@@ -1,5 +1,5 @@
 pipeline {
-    agent { label 'linux-agent' }
+    agent { label 'linux' }
 
     environment {
         SLACK_WEBHOOK = credentials('slack-webhook')
